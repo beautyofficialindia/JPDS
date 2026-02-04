@@ -6,7 +6,7 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-gray-900 text-white">
       <Head>
-        <title>JPDS - Architecture Design Studio</title>
+        <title>JPDS - Boutique Design Studio</title>
         <meta name="description" content="High-end residences, landscape architecture, urban design, public art, and environmental planning across India." />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
       </Head>
@@ -32,7 +32,7 @@ export default function Home() {
               <div className="w-16 h-0.5 bg-gray-400"></div>
             </div>
             <p className="mt-4 text-gray-300 italic">
-              Architecture Studio Based in Faridabad, Serving Pan-India Visions.
+              Boutique Studio Based in Faridabad, Serving Pan-India Visions.
             </p>
           </div>
 
@@ -48,7 +48,7 @@ export default function Home() {
 
           {/* Subtle Tagline */}
           <p className="mt-10 text-sm uppercase tracking-widest opacity-75">
-            Our studio offers expert services in architecture, interior design, and Vastu consulting to create spaces that are both harmonious and functional.
+            Innovating Harmony Between Nature and Urban Life
           </p>
         </div>
       </section>
