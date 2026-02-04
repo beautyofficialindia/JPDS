@@ -32,7 +32,7 @@ export default function Home() {
               <div className="w-16 h-0.5 bg-gray-400"></div>
             </div>
             <p className="mt-4 text-gray-300 italic">
-              Boutique Studio Based in Faridabad, Serving Pan-India Visions.
+              Architecture..... Studio Based in Faridabad, Serving Pan-India Visions.
             </p>
           </div>
 
